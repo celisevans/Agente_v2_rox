@@ -1,0 +1,13 @@
+familia,vertices,aristas,dijkstra_mediana_ms,dijkstra_iqr_ms,bellman_ford_mediana_ms,bellman_ford_iqr_ms,ratio_bf_sobre_dijkstra
+Aleatoria,50,200,0.0704,0.0211,0.2122,0.0026,3.01
+Aleatoria,150,600,0.2363,0.0734,0.5871,0.5961,2.48
+Aleatoria,300,1200,0.4804,0.0136,2.0204,1.3261,4.21
+Aleatoria,600,2400,1.6164,0.8965,4.2271,1.2445,2.62
+Estructurada (Malla),49,84,0.0539,0.0011,0.0724,0.0015,1.34
+Estructurada (Malla),144,264,0.1758,0.005,0.2366,0.0019,1.35
+Estructurada (Malla),289,544,0.3904,0.1007,0.4895,0.0085,1.25
+Estructurada (Malla),600,1151,0.8165,0.0242,1.0839,0.5498,1.33
+Adversa (Cascada),50,97,0.0836,0.0014,0.0774,0.001,0.93
+Adversa (Cascada),150,297,0.2915,0.0303,0.244,0.0382,0.84
+Adversa (Cascada),300,597,0.6174,0.0638,0.4793,0.0237,0.78
+Adversa (Cascada),600,1197,1.3579,0.4083,0.9736,0.0172,0.72
